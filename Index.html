@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Feliz San Valentín ❤️</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #000000, #1a1a1a);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #ff4d6d;
+      font-size: 2.5em;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 20px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 0 20px rgba(255,77,109,0.5);
+    }
+    .time {
+      font-size: 1.2em;
+      margin-top: 20px;
+      color: #ffd6e0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Feliz San Valentín ❤️</h1>
+    <p>Mi amor,</p>
+    <p>
+      Mi amor empezó por ti y no tiene final.  
+      Gracias por existir y hacerme tan feliz.
+    </p>
+
+    <div class="time" id="contador"></div>
+  </div>
+
+<script>
+  const inicioAmor = new Date("2024-12-28T00:00:00"
+
+  function actualizarContador() {
+    const ahora = new Date();
+    const diferencia = ahora - inicioAmor;
+
+    const segundos = Math.floor(diferencia / 1000) % 60;
+    const minutos = Math.floor(diferencia / (1000 * 60)) % 60;
+    const horas = Math.floor(diferencia / (1000 * 60 * 60)) % 24;
+    const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+
+    document.getElementById("contador").innerHTML =
+      `Mi amor empezó por ti hace <br><br>
+      ❤️ ${dias} días ${horas} horas ${minutos} minutos ${segundos} segundos ❤️`;
+  }
+
+  setInterval(actualizarContador, 1000);
+  actualizarContador();
+</script>
+
+</body>
+</html>
